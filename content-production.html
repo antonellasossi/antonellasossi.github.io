@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Antonella Sossi — Brand & Creative Strategist based in Madrid. Campaigns, brand identities and experiences for fashion, beauty and lifestyle.">
-<meta property="og:title" content="Content Production — Antonella Sossi">
-<meta property="og:description" content="Antonella Sossi — Brand & Creative Strategist based in Madrid. Campaigns, brand identities and experiences for fashion, beauty and lifestyle.">
+<meta name="description" content="Antonella Sossi — Social Media Manager & Content Creator based in Madrid. Content, social media and communities for fashion, beauty and lifestyle brands.">
+<meta property="og:title" content="Content Creation — Antonella Sossi">
+<meta property="og:description" content="Antonella Sossi — Social Media Manager & Content Creator based in Madrid. Content, social media and communities for fashion, beauty and lifestyle brands.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<title>Content Production — Antonella Sossi</title>
+<title>Content Creation — Antonella Sossi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
@@ -196,140 +196,173 @@ footer{border-top:1px solid var(--ink);padding:26px 0 0;overflow:hidden}
   .stats div:first-child{padding-left:0;border-left:0}
   .band{padding:26px}
 }
-</style><style>
-.galC{margin-top:16px;display:grid;grid-template-columns:1fr 1.3fr 1fr 1fr;grid-template-rows:250px 250px;gap:10px}
-.galC figure{border-radius:16px;overflow:hidden;background:#eee}
-.galC figure:nth-child(1){grid-row:span 2}
-.galC figure:nth-child(4){grid-row:span 2}
-.ct{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:14px}
-.ct .eyebrow{font-size:11px}
-.ct h4{font-size:clamp(24px,2.4vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
-.ct ul{list-style:none;display:flex;flex-direction:column;gap:10px}
-.ct li{color:var(--muted);font-size:15px;line-height:1.55;padding-left:18px;position:relative}
-.ct li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--mocha)}
-
-.bts{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px;margin-top:16px;align-items:stretch}
-.bts .ph1{border-radius:22px;overflow:hidden;height:520px}
-.lab{display:grid;grid-template-columns:1.1fr .45fr .45fr;gap:12px;align-items:stretch}
-.lab .ct{justify-content:center}
-.tk{position:relative;display:block;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--ink);color:var(--paper);text-decoration:none}
-.tk img{position:absolute;inset:0}
-.tk .tag{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--ink);border-radius:12px;padding:10px 12px}
-.tk .tag b{display:block;font-size:20px;font-weight:700;letter-spacing:-.03em;line-height:1}
-.tk .tag span{font-size:12px;color:var(--muted)}
-.tk.solid{display:flex;flex-direction:column;justify-content:space-between;padding:20px;background:var(--tint)}
-.tk.solid .big2{font-weight:700;font-size:clamp(38px,4vw,58px);letter-spacing:-.05em;line-height:.9;color:var(--ink)}
-.tk.solid p{color:var(--muted);font-size:14px}
-.tk.solid .tag{position:static;background:var(--paper)}
-.vstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
-.vstrip figure{border-radius:16px;overflow:hidden;aspect-ratio:3/4}
+</style>
+<style>
+.shead{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:34px}
+.shead h3{font-size:clamp(26px,2.4vw,34px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.shead p{color:var(--muted);font-size:17px;line-height:1.65;max-width:46ch}
+/* phones */
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:clamp(18px,4vw,56px)}
+.ph{text-decoration:none;color:var(--ink);display:block}
+.ph .frame{position:relative;display:block;aspect-ratio:9/19;border-radius:38px;padding:9px;background:#1B1815;box-shadow:0 18px 40px rgba(27,24,21,.14)}
+.ph .scr{position:relative;display:block;width:100%;height:100%;border-radius:30px;overflow:hidden;background:#000}
+.ph .scr img{transition:transform .5s ease}
+.ph:hover .scr img{transform:scale(1.04)}
+.ph .notch{position:absolute;top:17px;left:50%;transform:translateX(-50%);width:30%;height:16px;border-radius:999px;background:#1B1815;z-index:2}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center}
+.play::after{content:"";margin-left:4px;border-left:15px solid var(--ink);border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ph .lbl{display:block;margin-top:16px;text-align:center}
+.ph .lbl b{display:block;font-size:15px;font-weight:700;letter-spacing:-.01em}
+.ph .lbl span{font-size:13px;color:var(--muted)}
+/* vibra alto */
+.va{display:grid;grid-template-columns:.62fr 1.38fr;gap:14px;height:600px}
+.feed{border-radius:22px;overflow:hidden;background:var(--paper);border:1px solid var(--line);position:relative}
+.feed img{object-position:top}
+.feed .pill{position:absolute;left:12px;top:12px}
+.car{position:relative;border-radius:22px;overflow:hidden}
+.track{display:flex;height:100%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 calc((100% - 10px)/2);height:100%;scroll-snap-align:start;border-radius:22px;overflow:hidden;background:#eee}
+.arw{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font-size:20px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.12);z-index:2}
+.arw.l{left:14px}.arw.r{right:14px}
+.arw:hover{background:var(--ink);color:var(--paper)}
+.count{position:absolute;right:14px;bottom:14px;z-index:2}
+/* tiktok phone */
+.tkwrap{display:grid;grid-template-columns:1fr 380px;gap:72px;align-items:center}
+.tkphone{width:min(380px,100%);aspect-ratio:9/16;border-radius:46px;padding:11px;background:#1B1815;box-shadow:0 22px 48px rgba(27,24,21,.16);position:relative}
+.tkphone .notch{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:30%;height:18px;border-radius:999px;background:#1B1815;z-index:2}
+.tkscr{height:100%;border-radius:36px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column;padding:52px 0 0}
+.tktop{text-align:center;padding:0 16px 16px}
+.tktop b{display:block;font-size:15px;font-weight:700}
+.tktop span{font-size:12px;color:var(--muted)}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.grid4 a{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:#000}
+.grid4 a img{transition:transform .5s ease}
+.grid4 a:hover img{transform:scale(1.05)}
+.tkfoot{margin-top:auto;padding:14px;text-align:center;font-size:12px;color:var(--muted)}
+.tklist{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--ink);margin-top:28px}
+.tklist a{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.tklist a b{white-space:nowrap;font-size:clamp(22px,2vw,28px);font-weight:700;letter-spacing:-.03em}
+.tklist a span{color:var(--muted);font-size:15px;align-self:center}
+.tklist a:hover span{color:var(--mocha)}
+/* events */
+.evg{display:grid;grid-template-columns:1.25fr 1fr 1fr .8fr;grid-template-rows:260px 260px;gap:10px}
+.evg figure{border-radius:16px;overflow:hidden;background:#eee}
+.evg figure:nth-child(1),.evg figure:nth-child(4){grid-row:span 2}
 @media (max-width:860px){
-  .galC{grid-template-columns:1fr 1fr;grid-template-rows:auto}
-  .galC figure{aspect-ratio:4/5;grid-row:auto!important}
-  .bts,.lab{grid-template-columns:1fr}
-  .bts .ph1{height:420px}
-  .vstrip{grid-template-columns:1fr 1fr}
+  .shead,.tkwrap{grid-template-columns:1fr;gap:16px}
+  .phones{grid-template-columns:repeat(3,1fr);gap:10px}
+  .ph .frame{border-radius:22px;padding:5px}
+  .ph .scr{border-radius:18px}
+  .ph .notch{top:10px;height:9px}
+  .play{width:36px;height:36px}
+  .ph .lbl b{font-size:12px}.ph .lbl span{font-size:11px}
+  .va{grid-template-columns:1fr;height:auto}
+  .feed{height:420px}
+  .car{height:460px}
+  .track figure{flex-basis:82%}
+  .arw{display:none}
+  .tkphone{margin:0 auto;width:300px;aspect-ratio:9/17}
+  .tkwrap{grid-template-columns:1fr}
+  .evg{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .evg figure{aspect-ratio:4/5;grid-row:auto!important}
 }
 </style>
 <main id="top"><div class="wrap">
   <a class="back" href="index.html#work" data-en="← All projects" data-es="← Todos los proyectos">← All projects</a>
 
   <header class="ptop">
-    <h1 data-en="Content<br>Production" data-es="Producción<br>de contenido">Content<br>Production</h1>
-    <p data-en="I don't just brief it. I can shoot it too. Knowing how content is made, on set, at an event, behind the camera, is what makes my concepts and briefs realistic." data-es="No solo lo planteo. También sé producirlo. Saber cómo se hace el contenido (en un set, en un evento, detrás de cámara) es lo que hace que mis conceptos y briefs sean realistas.">I don't just brief it. I can shoot it too. Knowing how content is made, on set, at an event, behind the camera, is what makes my concepts and briefs realistic.</p>
+    <h1 data-en="Content<br>Creation" data-es="Creación<br>de contenido">Content<br>Creation</h1>
+    <p data-en="Creating content has always been one of my strongest passions: from fashion photography for my own brand to reels for a brand with its own guidelines, and my own channel, where I do it just for the love of it." data-es="Crear contenido siempre ha sido una de mis grandes pasiones: desde fotografía de moda para mi propia marca hasta reels para una marca con sus propios lineamientos, y mi propio canal, donde lo hago por puro gusto.">Creating content has always been one of my strongest passions: from fashion photography for my own brand to reels for a brand with its own guidelines, and my own channel, where I do it just for the love of it.</p>
   </header>
 
   <div class="facts">
-    <div class="fact"><small data-en="Work for" data-es="Para">Work for</small><span data-en="TrepCamp · Vibra Alto · Personal" data-es="TrepCamp · Vibra Alto · Personal">TrepCamp · Vibra Alto · Personal</span></div>
-    <div class="fact"><small data-en="Formats" data-es="Formatos">Formats</small><span data-en="Photo · Video · Interviews" data-es="Foto · Vídeo · Entrevistas">Photo · Video · Interviews</span></div>
-    <div class="fact"><small data-en="Tools" data-es="Herramientas">Tools</small><span>Lightroom · CapCut · Canva</span></div>
-    <div class="fact"><small data-en="Platforms" data-es="Plataformas">Platforms</small><span>Instagram · TikTok</span></div>
+    <div class="fact"><small data-en="Brands" data-es="Marcas">Brands</small><span>TrepCamp · Vibra Alto · Personal</span></div>
+    <div class="fact"><small data-en="Formats" data-es="Formatos">Formats</small><span data-en="Reels · TikTok · Photography" data-es="Reels · TikTok · Fotografía">Reels · TikTok · Photography</span></div>
+    <div class="fact"><small data-en="I do" data-es="Hago">I do</small><span data-en="Idea · Shoot · Edit" data-es="Idea · Grabación · Edición">Idea · Shoot · Edit</span></div>
+    <div class="fact"><small data-en="Tools" data-es="Herramientas">Tools</small><span>CapCut · Premiere · Lightroom</span></div>
   </div>
 
-  <div class="galC">
+  <section class="sec">
+    <div class="shead">
+      <div><div class="num-h"><b>01</b> / <span data-en="For brands" data-es="Para marcas">For brands</span></div><h3 data-en="TrepCamp, to the brand&#39;s brief." data-es="TrepCamp, según el brief de la marca.">TrepCamp, to the brand&#39;s brief.</h3></div>
+      <p data-en="Event recaps and program vlogs created to TrepCamp&#39;s brief: the narrative, pacing and length follow the brand&#39;s guidelines." data-es="Recaps de eventos y vlogs de programas creados según el brief de TrepCamp: la narrativa, el ritmo y la duración siguen los lineamientos de la marca.">Event recaps and program vlogs created to TrepCamp&#39;s brief: the narrative, pacing and length follow the brand&#39;s guidelines.</p>
+    </div>
+    <div class="phones">
+      <a class="ph" href="https://drive.google.com/file/d/1cAwFlxF5mv1qlb8AiD-YPk-ZeelNnKG6/view" target="_blank" rel="noopener" aria-label="Watch video"><span class="frame"><span class="notch"></span><span class="scr"><img src="assets/img/content/tc-forbes.jpg" alt=""><span class="play"></span></span></span><span class="lbl"><b data-en="Forbes 30 Under 30" data-es="Forbes 30 Under 30">Forbes 30 Under 30</b><span data-en="Event recap · Madrid" data-es="Recap del evento · Madrid">Event recap · Madrid</span></span></a>
+      <a class="ph" href="https://drive.google.com/file/d/15tX8_6qR-FxQ7kUQGcIvpKODV23iZGg3/view" target="_blank" rel="noopener" aria-label="Watch video"><span class="frame"><span class="notch"></span><span class="scr"><img src="assets/img/content/tc-madrid.jpg" alt=""><span class="play"></span></span></span><span class="lbl"><b data-en="TrepCamp Madrid" data-es="TrepCamp Madrid">TrepCamp Madrid</b><span data-en="Program vlog" data-es="Vlog del programa">Program vlog</span></span></a>
+      <a class="ph" href="https://drive.google.com/file/d/105VqZ_jyz3nzc-x6y13GHzqoYhlPE_uY/view" target="_blank" rel="noopener" aria-label="Watch video"><span class="frame"><span class="notch"></span><span class="scr"><img src="assets/img/content/tc-ny.jpg" alt=""><span class="play"></span></span></span><span class="lbl"><b data-en="TrepCamp New York" data-es="TrepCamp New York">TrepCamp New York</b><span data-en="Program vlog" data-es="Vlog del programa">Program vlog</span></span></a>
+    </div>
+  </section>
+
+  <section class="sec" id="photography">
+    <div class="shead">
+      <div><div class="num-h"><b>02</b> / <span data-en="Fashion photography" data-es="Fotografía de moda">Fashion photography</span></div><h3 data-en="Vibra Alto, shot by me." data-es="Vibra Alto, fotografiada por mí.">Vibra Alto, shot by me.</h3></div>
+      <p data-en="For my own clothing brand I shot every model photo, detail and flat lay, defining a clean, consistent look." data-es="Para mi propia marca de ropa fotografié cada foto con modelo, detalle y flat lay, definiendo una estética limpia y coherente.">For my own clothing brand I shot every model photo, detail and flat lay, defining a clean, consistent look.</p>
+    </div>
+    <div class="va">
+      <div class="feed"><img src="assets/img/vibra-alto/feed.jpg" alt=""><span class="pill">Instagram feed</span></div>
+      <div class="car">
+        <button class="arw l" aria-label="Previous">←</button><button class="arw r" aria-label="Next">→</button>
+        <div class="track">
+        <figure><img src="assets/img/vibra-alto/c01.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c02.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c03.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c04.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c05.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c06.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c07.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c08.jpg" alt=""></figure>
+        <figure><img src="assets/img/vibra-alto/c09.jpg" alt=""></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="tkwrap">
+      <div>
+        <div class="num-h"><b>03</b> / <span data-en="Personal work" data-es="Trabajo personal">Personal work</span></div>
+        <div class="two" style="display:block"><h3 data-en="My own channel." data-es="Mi propio canal.">My own channel.</h3>
+        <p data-en="Editing is one of my favourite hobbies. On my own channel I create travel and review content, from the hook to the final cut." data-es="Editar es uno de mis hobbies favoritos. En mi propio canal creo contenido de viajes y reviews, desde el hook hasta el corte final.">Editing is one of my favourite hobbies. On my own channel I create travel and review content, from the hook to the final cut.</p></div>
+        <div class="tklist">
+      <a href="https://vm.tiktok.com/ZN8SNTXhr/" target="_blank" rel="noopener"><b>101K <em class="s" style="font-size:.8em;color:var(--mocha)" data-en="views" data-es="views">views</em></b><span data-en="Summer cinema in Cibeles · Watch →" data-es="Cine de verano en Cibeles · Ver →">Summer cinema in Cibeles · Watch →</span></a>
+      <a href="https://vm.tiktok.com/ZN8SFMpNX/" target="_blank" rel="noopener"><b>14.6K <em class="s" style="font-size:.8em;color:var(--mocha)" data-en="views" data-es="views">views</em></b><span data-en="Sunrise in Madeira · Watch →" data-es="Amanecer en Madeira · Ver →">Sunrise in Madeira · Watch →</span></a>
+      <a href="https://www.tiktok.com/@user9618615090126/video/7707715911603588385" target="_blank" rel="noopener"><b>13.1K <em class="s" style="font-size:.8em;color:var(--mocha)" data-en="views" data-es="views">views</em></b><span data-en="Journaling with friends · Watch →" data-es="Journaling con amigas · Ver →">Journaling with friends · Watch →</span></a>
+      <a href="https://www.tiktok.com/@user9618615090126/video/7684356256789777686" target="_blank" rel="noopener"><b>9.5K <em class="s" style="font-size:.8em;color:var(--mocha)" data-en="views" data-es="views">views</em></b><span data-en="Photobooth spots · Watch →" data-es="Lugares con photobooth · Ver →">Photobooth spots · Watch →</span></a>
+        </div>
+      </div>
+      <div class="tkphone"><span class="notch"></span><div class="tkscr">
+        <div class="tktop"><b>TikTok</b><span data-en="Travel · Reviews · Lifestyle" data-es="Viajes · Reviews · Lifestyle">Travel · Reviews · Lifestyle</span></div>
+        <div class="grid4">
+          <a href="https://vm.tiktok.com/ZN8SNTXhr/" target="_blank" rel="noopener" aria-label="Watch on TikTok"><img src="assets/img/content/tt-cibeles.jpg" alt=""></a>
+          <a href="https://vm.tiktok.com/ZN8SFMpNX/" target="_blank" rel="noopener" aria-label="Watch on TikTok"><img src="assets/img/content/tt-madeira.jpg" alt=""></a>
+          <a href="https://www.tiktok.com/@user9618615090126/video/7707715911603588385" target="_blank" rel="noopener" aria-label="Watch on TikTok"><img src="assets/img/content/tt-journal.jpg" alt=""></a>
+          <a href="https://www.tiktok.com/@user9618615090126/video/7684356256789777686" target="_blank" rel="noopener" aria-label="Watch on TikTok"><img src="assets/img/content/tt-photobooth.jpg" alt=""></a>
+        </div>
+        <div class="tkfoot" data-en="Tap a video to watch it on TikTok" data-es="Toca un vídeo para verlo en TikTok">Tap a video to watch it on TikTok</div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="shead">
+      <div><div class="num-h"><b>04</b> / <span data-en="Event coverage" data-es="Cobertura de eventos">Event coverage</span></div><h3 data-en="Telling the event with a camera." data-es="Contar el evento con la cámara.">Telling the event with a camera.</h3></div>
+      <p data-en="I covered TrepCamp&#39;s events end to end: talks, speakers, details and behind the scenes, plus on-site interviews with participants." data-es="Cubrí los eventos de TrepCamp de principio a fin: charlas, ponentes, detalles y backstage, además de entrevistas a los participantes en el momento.">I covered TrepCamp&#39;s events end to end: talks, speakers, details and behind the scenes, plus on-site interviews with participants.</p>
+    </div>
+  <div class="evg">
     <figure><img src="assets/img/content/01.jpg" alt=""></figure>
-    <figure><img src="assets/img/events/14.jpg" alt=""></figure>
     <figure><img src="assets/img/events/11.jpg" alt=""></figure>
-    <figure><img src="assets/img/content/02.jpg" alt="" style="object-position:center 30%"></figure>
     <figure><img src="assets/img/events/13.jpg" alt="" style="object-position:center 60%"></figure>
-    <figure><img src="assets/img/content/03.jpg" alt=""></figure>
+    <figure><img src="assets/img/content/02.jpg" alt="" style="object-position:center 30%"></figure>
+    <figure><img src="assets/img/events/09.jpg" alt=""></figure>
+    <figure><img src="assets/img/events/14.jpg" alt=""></figure>
   </div>
-  <p class="cap" data-en="All photographed by me: LOEWE and BUND masterclasses, Forbes 30 Under 30, and TrepCamp programs in Madrid." data-es="Todas fotografiadas por mí: masterclasses de LOEWE y BUND, Forbes 30 Under 30 y programas de TrepCamp en Madrid.">All photographed by me: LOEWE and BUND masterclasses, Forbes 30 Under 30, and TrepCamp programs in Madrid.</p>
-
-  <section class="sec two">
-    <div>
-      <div class="num-h"><b>01</b> / <span data-en="Why it matters" data-es="Por qué importa">Why it matters</span></div>
-      <h3 data-en="Strategy that can be made." data-es="Estrategia que se puede producir.">Strategy that can be made.</h3>
-      <p data-en="Before moving into strategy, I produced most of TrepCamp's content myself. I know what a shoot needs, how long an edit takes and what actually works on camera, so the ideas I propose are ones a team can bring to life." data-es="Antes de pasar a estrategia, produje yo misma la mayor parte del contenido de TrepCamp. Sé lo que necesita una sesión, cuánto lleva una edición y qué funciona de verdad en cámara, así que las ideas que propongo son ideas que un equipo puede hacer realidad.">Before moving into strategy, I produced most of TrepCamp's content myself. I know what a shoot needs, how long an edit takes and what actually works on camera, so the ideas I propose are ones a team can bring to life.</p>
-    </div>
-    <div>
-      <div class="num-h"><b>02</b> / <span data-en="What I produce" data-es="Qué produzco">What I produce</span></div>
-      <h3 data-en="Behind the camera." data-es="Detrás de la cámara.">Behind the camera.</h3>
-      <div class="icons">
-        <div class="ic"><span><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><b data-en="Photography" data-es="Fotografía">Photography</b></div>
-        <div class="ic"><span><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span><b data-en="Video" data-es="Vídeo">Video</b></div>
-        <div class="ic"><span><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg></span><b data-en="Interviews" data-es="Entrevistas">Interviews</b></div>
-        <div class="ic"><span><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><b data-en="Event coverage" data-es="Cobertura de eventos">Event coverage</b></div>
-        <div class="ic"><span><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8 8.5L20 16M8 15.5L20 8"/></svg></span><b data-en="Editing" data-es="Edición">Editing</b></div>
-      </div>
-    </div>
+  <p class="cap" data-en="LOEWE and BUND masterclasses, Forbes 30 Under 30 and ESIC, Madrid. All photographed by me." data-es="Masterclasses de LOEWE y BUND, Forbes 30 Under 30 y ESIC, Madrid. Todas fotografiadas por mí.">LOEWE and BUND masterclasses, Forbes 30 Under 30 and ESIC, Madrid. All photographed by me.</p>
   </section>
 
-  <section class="sec">
-    <div class="num-h"><b>03</b> / TrepCamp</div>
-    <div class="bts">
-      <div class="ph1"><img src="assets/img/content/04.jpg" alt="" style="object-position:center 40%"></div>
-      <div class="ct">
-        <div class="eyebrow" data-en="Photo · Video · Interviews" data-es="Foto · Vídeo · Entrevistas">Photo · Video · Interviews</div>
-        <h4 data-en="The brand's content, made by me" data-es="El contenido de la marca, hecho por mí">The brand's content, made by me</h4>
-        <ul>
-          <li data-en="Shot the brand's photo library, used across every channel." data-es="Hice la biblioteca de fotos de la marca, que se usa en todos los canales.">Shot the brand's photo library, used across every channel.</li>
-          <li data-en="Filmed the footage for the programs' official trailers." data-es="Grabé el material para los tráilers oficiales de los programas.">Filmed the footage for the programs' official trailers.</li>
-          <li data-en="Covered events, company visits, conferences and masterclasses for social media." data-es="Cubrí eventos, visitas a empresas, conferencias y masterclasses para redes.">Covered events, company visits, conferences and masterclasses for social media.</li>
-          <li data-en="Recorded participant testimonials, and interviewed speakers from LOEWE and BUND." data-es="Grabé testimoniales de participantes y entrevisté a speakers de LOEWE y BUND.">Recorded participant testimonials, and interviewed speakers from LOEWE and BUND.</li>
-          <li data-en="Directed group shoots on location, like this one in Madrid's Retiro park." data-es="Dirigí sesiones grupales en exteriores, como esta en el Retiro de Madrid.">Directed group shoots on location, like this one in Madrid's Retiro park.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="num-h"><b>04</b> / Vibra Alto</div>
-    <div class="vstrip">
-      <figure><img src="assets/img/vibra-alto/02.jpg" alt=""></figure>
-      <figure><img src="assets/img/vibra-alto/06.jpg" alt=""></figure>
-      <figure><img src="assets/img/vibra-alto/01.jpg" alt=""></figure>
-      <figure><img src="assets/img/vibra-alto/03.jpg" alt=""></figure>
-    </div>
-    <p class="cap" data-en="Every model photo, product detail and flat lay of the brand, shot by me. See the full project in Brand Building &amp; Creative Direction." data-es="Todas las fotos con modelo, detalles de producto y flat lays de la marca, hechas por mí. El proyecto completo está en Brand Building.">Every model photo, product detail and flat lay of the brand, shot by me. See the full project in Brand Building &amp; Creative Direction.</p>
-  </section>
-
-  <section class="sec">
-    <div class="num-h"><b>05</b> / <span data-en="Personal work" data-es="Trabajo personal">Personal work</span></div>
-    <div class="lab">
-      <div class="ct">
-        <div class="eyebrow">TikTok</div>
-        <h4 data-en="My personal creative lab" data-es="Mi laboratorio creativo personal">My personal creative lab</h4>
-        <ul>
-          <li data-en="I love creating content so much that I started my own TikTok: travel, lifestyle, fashion, skincare and local recommendations." data-es="Me gusta tanto crear contenido que empecé mi propio TikTok: viajes, lifestyle, moda, skincare y recomendaciones locales.">I love creating content so much that I started my own TikTok: travel, lifestyle, fashion, skincare and local recommendations.</li>
-          <li data-en="It's where I test formats, trends and storytelling with my own audience." data-es="Es donde pruebo formatos, tendencias y storytelling con mi propia audiencia.">It's where I test formats, trends and storytelling with my own audience.</li>
-        </ul>
-      </div>
-      <a class="tk" href="https://vm.tiktok.com/ZN8SNTXhr/" target="_blank">
-        <img src="assets/img/content/05.jpg" alt="">
-        <div class="tag"><b>85.6K</b><span data-en="Cibeles summer cinema · Watch →" data-es="Cine de verano en Cibeles · Ver →">Cibeles summer cinema · Watch →</span></div>
-      </a>
-      <a class="tk" href="https://vm.tiktok.com/ZN8SFMpNX/" target="_blank">
-        <img src="assets/img/content/06.jpg" alt="">
-        <div class="tag"><b>10K+</b><span data-en="Madeira sunrise vlog · Watch →" data-es="Vlog de amanecer en Madeira · Ver →">Madeira sunrise vlog · Watch →</span></div>
-      </a>
-    </div>
-  </section>
-
-
-  <a class="next" href="index.html#work"><div><div class="eyebrow" data-en="Back to" data-es="Volver a">Back to</div><b data-en="All projects" data-es="Todos los proyectos">All projects</b></div><span class="arrow">→</span></a>
+  <a class="next" href="brand-strategy.html"><div><div class="eyebrow" data-en="Next project" data-es="Siguiente proyecto">Next project</div><b>Social Media &amp; Community Management</b></div><span class="arrow">→</span></a>
 </div></main>
-
 
 <footer><div class="wrap">
   <div class="foot"><a href="mailto:antonellasossi@icloud.com">antonellasossi@icloud.com</a><a href="https://www.linkedin.com/in/antonella-sossi/" target="_blank" rel="noopener">LinkedIn</a><span>Madrid, Spain</span><span>© 2026 Antonella Sossi</span></div>
@@ -361,6 +394,11 @@ addEventListener('load',fit);addEventListener('resize',fit);document.fonts&&docu
   });
   if(l==='es'){ var b=document.querySelector('.lang button[data-l="es"]'); if(b) b.click(); }
 }catch(e){}})();
+</script>
+<script>
+document.querySelectorAll('.car').forEach(function(c){var t=c.querySelector('.track');
+c.querySelector('.arw.l').onclick=function(){t.scrollBy({left:-t.clientWidth/2,behavior:'smooth'})};
+c.querySelector('.arw.r').onclick=function(){var end=t.scrollLeft+t.clientWidth>=t.scrollWidth-4;t.scrollTo({left:end?0:t.scrollLeft+t.clientWidth/2,behavior:'smooth'})};});
 </script>
 </body>
 </html>
